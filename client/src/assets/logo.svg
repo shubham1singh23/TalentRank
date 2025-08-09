@@ -1,0 +1,14 @@
+<svg width="200" height="40" viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="200" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="2" y="6" width="28" height="28" rx="8" fill="url(#g)"/>
+    <path d="M10 26 L16 14 L18.5 19 L22 14 L20 26 Z" fill="white"/>
+  </g>
+  <text x="40" y="26" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="url(#g)">Talent</text>
+  <text x="104" y="26" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="url(#g)">Rank</text>
+</svg> 
